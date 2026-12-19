@@ -1,0 +1,16 @@
+# служебное и тяжёлое
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.docx
+*.pdf
+phis_ctrl3/
+Лабораторная_11_Obsidian/
+fiz_raw/_*.py
+_*.py
+__pycache__/
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
