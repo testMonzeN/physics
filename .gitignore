@@ -9,6 +9,12 @@ phis_ctrl3/
 Лабораторная_11_Obsidian/
 fiz_raw/_*.py
 _*.py
+_qa_dump/
+fiz_raw/
+org2026_raw/
+hist_q_out.txt
+parse_hist_q.js
+Конспект_*.md
 __pycache__/
 .vscode/
 .idea/
